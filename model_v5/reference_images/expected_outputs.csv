@@ -1,0 +1,17 @@
+file,true,p_cat,p_non_target,p_empty
+non_target_cct_58ede32c-23d2-11e8-a6a3-ec086b02610b_0.png,non_target,0.0859,0.8359,0.0781
+non_target_lila_46d9c5378c2efc44.png,non_target,0.0391,0.9492,0.0117
+non_target_cct_59d27e51-23d2-11e8-a6a3-ec086b02610b_0.png,non_target,0.0312,0.5391,0.4297
+non_target_lila_a34deecd24de8a4a.png,non_target,0.0078,0.9766,0.0156
+cat_cct_5a2638b3-23d2-11e8-a6a3-ec086b02610b_0.png,cat,0.2617,0.7227,0.0156
+cat_lila_2b0376eac09f8453.png,cat,0.1523,0.832,0.0117
+cat_cct_59f1283b-23d2-11e8-a6a3-ec086b02610b_0.png,cat,0.043,0.8086,0.1484
+non_target_inat_415444465.png,non_target,0.7148,0.2461,0.043
+non_target_inat_417478056.png,non_target,0.1055,0.7773,0.1172
+empty_cct_59862581-23d2-11e8-a6a3-ec086b02610b_e0.png,empty,0.0,0.0117,0.9883
+empty_cct_59a94d3c-23d2-11e8-a6a3-ec086b02610b_e0.png,empty,0.0117,0.1289,0.8594
+cat_inat_410372821.png,cat,0.207,0.7812,0.0117
+cat_lila_13addb7f449bbf12.png,cat,0.9883,0.0078,0.0039
+cat_inat_415380528.png,cat,0.9258,0.0469,0.0273
+cat_kaggle_25_1311_b0.png,cat,0.6914,0.2852,0.0273
+cat_kaggle_25_335_b0.png,cat,0.9414,0.0547,0.0039
